@@ -8,18 +8,33 @@ Options for defining canary as an actual Lovelace card.
 | ------- | -------- | ------------------------------------------- |
 | `type`  | `string` | **Required**: `custom:canary-card`          |
 | `card`  | `object` | **Required**: The lovelace card to display. |
-| `style` | `string` | The CSS styles to apply to the canary card. |
+| `style` | `string\|map` | The CSS styles to apply to the canary card. |
 | `theme` | `string` | Set to any theme within `themes.yaml`.      |
 
-### Example
+### Examples
 
 ```yaml
 type: 'custom:canary-card'
 theme: midnight
 style: |
   ha-card {
-    --primary-text-color: red;
+    font-variant: small-caps;
   }
+  .card-header {
+    font-size: 16px;
+  }
+card:
+  type: entities
+  title: Entities
+  entities:
+    - entity: light.bedroom_light
+```
+
+```yaml
+type: 'custom:canary-card'
+style:
+  --primary-text-color: yellow
+  --card-background-color: black
 card:
   type: entities
   title: Entities
