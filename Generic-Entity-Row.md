@@ -89,11 +89,11 @@ All entity rows can use the **`canary_theme`** option to apply a theme to a spec
     canary_theme: midnight
 ```
 
-## hide_warnings
+## hide_warning
 
-All entity rows now have access to the **`hide_warnings`** option, when set to true it will hide the row if it shows a warning, e.g. if the configured entity is missing.
+All entity rows now have access to the **`hide_warning`** option, when set to true it will hide the row if it shows a warning, e.g. if the configured entity is missing.
 
 ```yaml
   - entity: light.bedroom
-    hide_warnings: true
+    hide_warning: true
 ```
