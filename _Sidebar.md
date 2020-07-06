@@ -18,6 +18,6 @@
 	* [`align`](https://github.com/jcwillox/lovelace-canary/wiki/Glance-Card#align)
 * [Vertical Stack](https://github.com/jcwillox/lovelace-canary/wiki/Vertical-Stack)
 	* [`in_card`](https://github.com/jcwillox/lovelace-canary/wiki/Vertical-Stack#in_card)
-* canary-card
+* [Canary Card](https://github.com/jcwillox/lovelace-canary/wiki/Canary-Card)
 	* `style`
 	* `theme`
