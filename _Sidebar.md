@@ -16,8 +16,8 @@
 	* [`canary_theme`](https://github.com/jcwillox/lovelace-canary/wiki/Generic-Card#canary_theme)
 * [Glance Card](https://github.com/jcwillox/lovelace-canary/wiki/Glance-Card)
 	* [`align`](https://github.com/jcwillox/lovelace-canary/wiki/Glance-Card#align)
-* vertical-stack
-	* `in_card`
+* [Vertical Stack](https://github.com/jcwillox/lovelace-canary/wiki/Vertical-Stack)
+	* [`in_card`](https://github.com/jcwillox/lovelace-canary/wiki/Vertical-Stack#in_card)
 * canary-card
 	* `style`
 	* `theme`
