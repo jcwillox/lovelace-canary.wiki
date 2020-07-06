@@ -82,7 +82,7 @@ All entity rows can use the **`canary_style`** option to apply a map of CSS styl
 
 ## canary_theme
 
-All entity rows can use the **`canary_theme`** option to apply a theme to specific row, similar to how the `theme` option works on cards. It can also be used as another way to apply CSS styles to a card. Note that if you change a theme this will not update when you reload themes, you will need to refresh the page.
+All entity rows can use the **`canary_theme`** option to apply a theme to a specific row, similar to how the `theme` option works on cards. It can also be used as another way to apply CSS styles to a card. Note that if you change a theme this will not update when you reload themes, you will need to refresh the page.
 
 ```yaml
   - entity: light.bedroom
