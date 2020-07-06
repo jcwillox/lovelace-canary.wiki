@@ -71,7 +71,7 @@ entities:
 
 ## canary_style
 
-All entity rows can use the **`canary_style`** option to apply a map of CSS styles to a card. Note that it must be a mapping, not an array or string.
+All entity rows can use the **`canary_style`** option to apply a map of CSS styles to an entity row. Note that it must be a mapping, not an array or string.
 
 ```yaml
   - entity: light.bedroom
@@ -82,7 +82,7 @@ All entity rows can use the **`canary_style`** option to apply a map of CSS styl
 
 ## canary_theme
 
-All entity rows can use the **`canary_theme`** option to apply a theme to a specific row, similar to how the `theme` option works on cards. It can also be used as another way to apply CSS styles to a card. Note that if you change a theme this will not update when you reload themes, you will need to refresh the page.
+All entity rows can use the **`canary_theme`** option to apply a theme to a specific row, similar to how the `theme` option works on cards. It can also be used as another way to apply CSS styles to an entity row. Note that if you change a theme this will not update when you reload themes, you will need to refresh the page.
 
 ```yaml
   - entity: light.bedroom
@@ -92,3 +92,8 @@ All entity rows can use the **`canary_theme`** option to apply a theme to a spec
 ## hide_warnings
 
 All entity rows now have access to the **`hide_warnings`** option, when set to true it will hide the row if it shows a warning, e.g. if the configured entity is missing.
+
+```yaml
+  - entity: light.bedroom
+    hide_warnings: true
+```
