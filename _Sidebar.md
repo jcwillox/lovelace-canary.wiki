@@ -1,6 +1,6 @@
 * [Home](https://github.com/jcwillox/lovelace-canary/wiki)
 * Disable modules
-* Disable extensions
+* [Disabling Extensions](https://github.com/jcwillox/lovelace-canary/wiki/Disabling-Extensions)
 * Troubleshooting
 
 ####  Available Extensions
