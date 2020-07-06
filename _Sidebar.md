@@ -10,10 +10,10 @@
 	* [`hide_warnings`](https://github.com/jcwillox/lovelace-canary/wiki/Generic-Entity-Row#hide_warnings)
 	* [`canary_style`](https://github.com/jcwillox/lovelace-canary/wiki/Generic-Entity-Row#canary_style)
 	* [`canary_theme`](https://github.com/jcwillox/lovelace-canary/wiki/Generic-Entity-Row#canary_theme)
-* generic-card (ha-card)
-	* `no_card`
-	* `canary_style`
-	* `canary_theme`
+* [Generic Card](https://github.com/jcwillox/lovelace-canary/wiki/Generic-Card)
+	* [`no_card`](https://github.com/jcwillox/lovelace-canary/wiki/Generic-Card#no_card)
+	* [`canary_style`](https://github.com/jcwillox/lovelace-canary/wiki/Generic-Card#canary_style)
+	* [`canary_theme`](https://github.com/jcwillox/lovelace-canary/wiki/Generic-Card#canary_theme)
 * glance-card
 	* `align`
 * vertical-stack
