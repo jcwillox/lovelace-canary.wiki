@@ -1,14 +1,15 @@
 * [Home](https://github.com/jcwillox/lovelace-canary/wiki)
-* Disabling modules/extensions
+* Disable modules
+* Disable extensions
 * Troubleshooting
 
 ####  Available Extensions
 
-* generic-entity-row
-	* `secondary_info`
-	* `hide_warning`
-	* `canary_style`
-	* `canary_theme`
+* [Generic Entity Row](https://github.com/jcwillox/lovelace-canary/wiki/Generic-Entity-Row)
+	* [`secondary_info`](https://github.com/jcwillox/lovelace-canary/wiki/Generic-Entity-Row#secondary_info)
+	* [`hide_warnings`](https://github.com/jcwillox/lovelace-canary/wiki/Generic-Entity-Row#hide_warnings)
+	* [`canary_style`](https://github.com/jcwillox/lovelace-canary/wiki/Generic-Entity-Row#canary_style)
+	* [`canary_theme`](https://github.com/jcwillox/lovelace-canary/wiki/Generic-Entity-Row#canary_theme)
 * generic-card (ha-card)
 	* `no_card`
 	* `canary_style`
